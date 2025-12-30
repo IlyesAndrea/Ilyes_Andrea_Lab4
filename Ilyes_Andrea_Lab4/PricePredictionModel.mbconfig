@@ -15,7 +15,7 @@
     "ColumnProperties": [
       {
         "ColumnName": "vendor_id",
-        "ColumnPurpose": "Feature",
+        "ColumnPurpose": "Ignore",
         "ColumnDataFormat": "String",
         "IsCategorical": true,
         "Type": "Column",
@@ -23,7 +23,7 @@
       },
       {
         "ColumnName": "rate_code",
-        "ColumnPurpose": "Feature",
+        "ColumnPurpose": "Ignore",
         "ColumnDataFormat": "Single",
         "IsCategorical": true,
         "Type": "Column",
@@ -83,29 +83,25 @@
         "Version": 1,
         "Type": "Trial",
         "TrainerName": "LightGbmRegression",
-        "Score": 0.94970367506732445,
-        "RuntimeInSeconds": 14.824,
+        "Score": 0.88798541376832851,
+        "RuntimeInSeconds": 13.562,
         "Parameter": {
           "_SCHEMA_": "e0 * e1 * e2 * e5",
           "e0": {
             "OutputColumnNames": [
-              "vendor_id",
               "payment_type"
             ],
             "InputColumnNames": [
-              "vendor_id",
               "payment_type"
             ]
           },
           "e1": {
             "OutputColumnNames": [
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
             ],
             "InputColumnNames": [
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
@@ -113,9 +109,7 @@
           },
           "e2": {
             "InputColumnNames": [
-              "vendor_id",
               "payment_type",
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
@@ -125,13 +119,13 @@
           "e5": {
             "NumberOfLeaves": 4,
             "MinimumExampleCountPerLeaf": 20,
-            "LearningRate": 0.67540278260473119,
-            "NumberOfTrees": 638,
+            "LearningRate": 0.26423235997404121,
+            "NumberOfTrees": 853,
             "SubsampleFraction": 0.99999977667298645,
-            "MaximumBinCountPerFeature": 340,
-            "FeatureFraction": 0.99176173322221073,
-            "L1Regularization": 2.4968260168454956E-10,
-            "L2Regularization": 0.87190503124682484,
+            "MaximumBinCountPerFeature": 263,
+            "FeatureFraction": 0.97265304995327573,
+            "L1Regularization": 2.3105136660197818E-10,
+            "L2Regularization": 0.83013314111354941,
             "LabelColumnName": "fare_amount",
             "FeatureColumnName": "Features"
           }
@@ -140,30 +134,26 @@
       {
         "Version": 1,
         "Type": "Trial",
-        "TrainerName": "LightGbmRegression",
-        "Score": 0.94857083786847063,
-        "RuntimeInSeconds": 16.122,
+        "TrainerName": "FastForestRegression",
+        "Score": 0.86530853305450517,
+        "RuntimeInSeconds": 2.911,
         "Parameter": {
-          "_SCHEMA_": "e0 * e1 * e2 * e5",
+          "_SCHEMA_": "e0 * e1 * e2 * e4",
           "e0": {
             "OutputColumnNames": [
-              "vendor_id",
               "payment_type"
             ],
             "InputColumnNames": [
-              "vendor_id",
               "payment_type"
             ]
           },
           "e1": {
             "OutputColumnNames": [
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
             ],
             "InputColumnNames": [
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
@@ -171,25 +161,17 @@
           },
           "e2": {
             "InputColumnNames": [
-              "vendor_id",
               "payment_type",
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
             ],
             "OutputColumnName": "Features"
           },
-          "e5": {
+          "e4": {
+            "NumberOfTrees": 12,
             "NumberOfLeaves": 4,
-            "MinimumExampleCountPerLeaf": 20,
-            "LearningRate": 0.99999977667298645,
-            "NumberOfTrees": 480,
-            "SubsampleFraction": 0.99999977667298645,
-            "MaximumBinCountPerFeature": 340,
-            "FeatureFraction": 0.98666524545522138,
-            "L1Regularization": 2E-10,
-            "L2Regularization": 0.99999977667298645,
+            "FeatureFraction": 0.97353345,
             "LabelColumnName": "fare_amount",
             "FeatureColumnName": "Features"
           }
@@ -198,30 +180,26 @@
       {
         "Version": 1,
         "Type": "Trial",
-        "TrainerName": "LightGbmRegression",
-        "Score": 0.9480196104823112,
-        "RuntimeInSeconds": 18.432,
+        "TrainerName": "FastForestRegression",
+        "Score": 0.8621772104869192,
+        "RuntimeInSeconds": 2.622,
         "Parameter": {
-          "_SCHEMA_": "e0 * e1 * e2 * e5",
+          "_SCHEMA_": "e0 * e1 * e2 * e4",
           "e0": {
             "OutputColumnNames": [
-              "vendor_id",
               "payment_type"
             ],
             "InputColumnNames": [
-              "vendor_id",
               "payment_type"
             ]
           },
           "e1": {
             "OutputColumnNames": [
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
             ],
             "InputColumnNames": [
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
@@ -229,25 +207,17 @@
           },
           "e2": {
             "InputColumnNames": [
-              "vendor_id",
               "payment_type",
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
             ],
             "OutputColumnName": "Features"
           },
-          "e5": {
-            "NumberOfLeaves": 4,
-            "MinimumExampleCountPerLeaf": 20,
-            "LearningRate": 0.6243805203950189,
-            "NumberOfTrees": 945,
-            "SubsampleFraction": 0.99999977667298645,
-            "MaximumBinCountPerFeature": 381,
-            "FeatureFraction": 0.98109964434064911,
-            "L1Regularization": 3.5607389339325168E-10,
-            "L2Regularization": 0.99999977667298645,
+          "e4": {
+            "NumberOfTrees": 10,
+            "NumberOfLeaves": 7,
+            "FeatureFraction": 1.0,
             "LabelColumnName": "fare_amount",
             "FeatureColumnName": "Features"
           }
@@ -256,30 +226,26 @@
       {
         "Version": 1,
         "Type": "Trial",
-        "TrainerName": "LightGbmRegression",
-        "Score": 0.94774174004606815,
-        "RuntimeInSeconds": 15.577,
+        "TrainerName": "FastForestRegression",
+        "Score": 0.8573256076342769,
+        "RuntimeInSeconds": 2.241,
         "Parameter": {
-          "_SCHEMA_": "e0 * e1 * e2 * e5",
+          "_SCHEMA_": "e0 * e1 * e2 * e4",
           "e0": {
             "OutputColumnNames": [
-              "vendor_id",
               "payment_type"
             ],
             "InputColumnNames": [
-              "vendor_id",
               "payment_type"
             ]
           },
           "e1": {
             "OutputColumnNames": [
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
             ],
             "InputColumnNames": [
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
@@ -287,25 +253,17 @@
           },
           "e2": {
             "InputColumnNames": [
-              "vendor_id",
               "payment_type",
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
             ],
             "OutputColumnName": "Features"
           },
-          "e5": {
+          "e4": {
+            "NumberOfTrees": 4,
             "NumberOfLeaves": 4,
-            "MinimumExampleCountPerLeaf": 21,
-            "LearningRate": 0.99999977667298645,
-            "NumberOfTrees": 703,
-            "SubsampleFraction": 0.99999977667298645,
-            "MaximumBinCountPerFeature": 356,
-            "FeatureFraction": 0.98221057076057827,
-            "L1Regularization": 2.2318522797946911E-10,
-            "L2Regularization": 0.57133228553954962,
+            "FeatureFraction": 0.9731784,
             "LabelColumnName": "fare_amount",
             "FeatureColumnName": "Features"
           }
@@ -314,30 +272,26 @@
       {
         "Version": 1,
         "Type": "Trial",
-        "TrainerName": "LightGbmRegression",
-        "Score": 0.94674868822280189,
-        "RuntimeInSeconds": 20.185,
+        "TrainerName": "FastForestRegression",
+        "Score": 0.85275233054913369,
+        "RuntimeInSeconds": 3.68,
         "Parameter": {
-          "_SCHEMA_": "e0 * e1 * e2 * e5",
+          "_SCHEMA_": "e0 * e1 * e2 * e4",
           "e0": {
             "OutputColumnNames": [
-              "vendor_id",
               "payment_type"
             ],
             "InputColumnNames": [
-              "vendor_id",
               "payment_type"
             ]
           },
           "e1": {
             "OutputColumnNames": [
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
             ],
             "InputColumnNames": [
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
@@ -345,25 +299,17 @@
           },
           "e2": {
             "InputColumnNames": [
-              "vendor_id",
               "payment_type",
-              "rate_code",
               "passenger_count",
               "trip_time_in_secs",
               "trip_distance"
             ],
             "OutputColumnName": "Features"
           },
-          "e5": {
+          "e4": {
+            "NumberOfTrees": 4,
             "NumberOfLeaves": 4,
-            "MinimumExampleCountPerLeaf": 20,
-            "LearningRate": 0.86175678573248338,
-            "NumberOfTrees": 787,
-            "SubsampleFraction": 0.99999977667298645,
-            "MaximumBinCountPerFeature": 362,
-            "FeatureFraction": 0.99999999,
-            "L1Regularization": 2E-10,
-            "L2Regularization": 0.99999977667298645,
+            "FeatureFraction": 1.0,
             "LabelColumnName": "fare_amount",
             "FeatureColumnName": "Features"
           }

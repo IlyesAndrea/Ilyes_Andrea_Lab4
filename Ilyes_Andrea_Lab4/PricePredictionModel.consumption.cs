@@ -6,7 +6,6 @@ using System.Linq;
 using System.IO;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
-
 namespace Ilyes_Andrea_Lab4
 {
     public partial class PricePredictionModel
@@ -17,20 +16,11 @@ namespace Ilyes_Andrea_Lab4
         #region model input class
         public class ModelInput
         {
-            [LoadColumn(0)]
-            [ColumnName(@"vendor_id")]
-            public string Vendor_id { get; set; }
-
-            [LoadColumn(1)]
-            [ColumnName(@"rate_code")]
-            public float Rate_code { get; set; }
-
             [LoadColumn(2)]
             [ColumnName(@"passenger_count")]
-
             [Range(1, 6, ErrorMessage = "Numărul de pasageri trebuie să fie între 1 și 6.")]
             public float Passenger_count { get; set; }
-        
+
             [LoadColumn(3)]
             [ColumnName(@"trip_time_in_secs")]
             public float Trip_time_in_secs { get; set; }
@@ -58,12 +48,6 @@ namespace Ilyes_Andrea_Lab4
         #region model output class
         public class ModelOutput
         {
-            [ColumnName(@"vendor_id")]
-            public float[] Vendor_id { get; set; }
-
-            [ColumnName(@"rate_code")]
-            public float Rate_code { get; set; }
-
             [ColumnName(@"passenger_count")]
             public float Passenger_count { get; set; }
 
